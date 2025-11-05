@@ -1,0 +1,121 @@
+/* ----- Estilos Generales ----- */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f9f9f9;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}
+
+main {
+    padding: 30px;
+}
+
+/* ----- Animación de títulos ----- */
+.titulo-animado {
+    animation: brillo 3s infinite alternate;
+}
+
+.subtitulo-animado {
+    animation: subir 2s infinite alternate;
+}
+
+@keyframes brillo {
+    0% { color: #ff9800; transform: scale(1); }
+    100% { color: #ff5722; transform: scale(1.1); }
+}
+
+@keyframes subir {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-10px); }
+}
+
+/* ----- Botones animados ----- */
+.boton {
+    display: inline-block;
+    background-color: #0078d7;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin: 10px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #005fa3;
+    transform: scale(1.1);
+}
+
+/* ----- Tabla de productos ----- */
+.tabla-productos {
+    width: 70%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    animation: aparecer 2s ease;
+}
+
+.tabla-productos th {
+    background-color: #0078d7;
+    color: white;
+    padding: 10px;
+}
+
+.tabla-productos td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.tabla-productos tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* ----- Empleados ----- */
+.empleados {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.empleado {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+    animation: flotar 4s infinite ease-in-out alternate;
+}
+
+.empleado:hover {
+    transform: scale(1.1);
+}
+
+.empleado img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+}
+
+@keyframes flotar {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-15px); }
+}
+
+/* ----- Footer ----- */
+footer p {
+    font-size: 14px;
+}
